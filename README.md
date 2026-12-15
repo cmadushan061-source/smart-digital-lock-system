@@ -40,4 +40,4 @@ The system is designed to provide secure locker access through password-based au
 Source code, circuit diagrams, hardware photographs, and documentation will be added progressively.
 
 ## Author
-Your Name
+D. W. Chamith Madushan
